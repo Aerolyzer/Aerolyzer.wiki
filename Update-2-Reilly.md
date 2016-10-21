@@ -3,6 +3,8 @@
 ### Plans for the coming week ###
 This upcoming week, our team plans on continuing research as documents come in from the group mailing list. We will also complete any outstanding tasks that Kim asks us to work on throughout the week, such as contributing more to our readme. We have revised our problem statement and will make further revisions using feedback from our professors, then send it to our clients for more feedback and signatures. 
 
+Our requirements document is due (signed) on Friday, so we will be working on that this week with our clients as well.
+
 ### Progress since last week ###
 We met with our TA Vee this week and discussed what to anticipate for our project. He went over some of the expectations for the class and gave us advice on working as a team, interacting with our client, and completing work for the capstone class. 
 
