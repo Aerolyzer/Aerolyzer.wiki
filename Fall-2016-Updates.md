@@ -5,3 +5,5 @@
 [Jesse Week 1](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-1-Jesse)
 
 [Reilly Week 2](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-2-Reilly)
+
+[Jesse Week 2](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-2-Jesse)
