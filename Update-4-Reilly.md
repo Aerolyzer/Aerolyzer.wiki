@@ -11,4 +11,4 @@ I also worked on our first coding task this week. This task involved writing a P
 ### Problems encountered ###
 I had some questions about our problem statement feedback, so I talked with Kirsten this week to better clarify what problem we are trying to solve with Aerolyzer. She helped me work through finding the best way to convey our project’s goal to others and helped me understand how we could make our web app marketable.
 
-Our team had some problems working on the Gantt chart, as we weren’t given any direction on where to start. Kim and Lewis helped us write out tasks to be completed until Expo based on our functional requirements, and we converted those into a working Gantt chart.
+Our team had some problems working on the Gantt chart, as we weren’t given any direction on where to start in class. Kim and Lewis helped us write out tasks to be completed until Expo based on our functional requirements, and we converted those into a working Gantt chart.
