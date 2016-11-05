@@ -1,5 +1,5 @@
-[Reilly](https://github.com/Aerolyzer/Aerolyzer/wiki/Reilly)
+[Reilly](https://github.com/Aerolyzer/Aerolyzer/wiki/Reilly-Fall-2016)
 
-[Sophia](https://github.com/Aerolyzer/Aerolyzer/wiki/Sophia)
+[Sophia](https://github.com/Aerolyzer/Aerolyzer/wiki/Sophia-Fall-2016)
 
-[Jesse](https://github.com/Aerolyzer/Aerolyzer/wiki/Jesse)
+[Jesse](https://github.com/Aerolyzer/Aerolyzer/wiki/Jesse-Fall-2016)
