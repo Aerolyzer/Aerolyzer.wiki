@@ -1,11 +1,12 @@
 
 #### [Python package index page](https://pypi.python.org/pypi/pylint/1.6.4) ####
 
+================
 Installation
-------------
+================
 
 Python packages
-'''''''''''''''
+------------
 
 Pylint should be easily installable using pip.
 
@@ -13,7 +14,7 @@ Pylint should be easily installable using pip.
 
 
 Source distribution installation
-''''''''''''''''''''''''''''''''
+------------
 
 From the source distribution, go to the extracted directory (located in the repo) and simply run
 
