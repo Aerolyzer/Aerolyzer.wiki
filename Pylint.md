@@ -1,5 +1,23 @@
+================
+Contents
+================
+[Installation](https://github.com/Aerolyzer/Aerolyzer/wiki/Pylint/#installation)
 
-#### [Python package index page](https://pypi.python.org/pypi/pylint/1.6.4) ####
+[Python packages](https://github.com/Aerolyzer/Aerolyzer/wiki/Pylint/#python-packages)
+
+[Source distribution installation](https://github.com/Aerolyzer/Aerolyzer/wiki/Pylint/#source-distribution-installation)
+
+[Running Pylint](https://github.com/Aerolyzer/Aerolyzer/wiki/Pylint/#running-pylint)
+
+[Invoking Pylint](https://github.com/Aerolyzer/Aerolyzer/wiki/Pylint/#invoking-pylint)
+
+[Command line options](https://github.com/Aerolyzer/Aerolyzer/wiki/Pylint/#command-line-options)
+
+[Parallel execution](https://github.com/Aerolyzer/Aerolyzer/wiki/Pylint/#parallel-executionpylint)
+
+[Exit codes](https://github.com/Aerolyzer/Aerolyzer/wiki/Pylint/#exit-codes)
+
+[Python package index page for Pylint](https://github.com/Aerolyzer/Aerolyzer/wiki/Pylint/#python-package-index-page)
 
 ================
 Installation
@@ -184,3 +202,8 @@ stderr stream message output.
 | 32  | usage error  | "internal error while receiving results from child linter" "Error occured, stopping the linter."  |
 |   |   | "return of linter.help()"  |
 |   |   | "Jobs number <#> should be greater than 0"  |
+
+
+
+#### [Python package index page](https://pypi.python.org/pypi/pylint/1.6.4) ####
+
