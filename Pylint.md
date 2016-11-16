@@ -1,6 +1,24 @@
 
 #### [Python package index page](https://pypi.python.org/pypi/pylint/1.6.4) ####
 
+Installation
+------------
+
+Python packages
+'''''''''''''''
+
+Pylint should be easily installable using pip.
+
+    python -m pip install pylint
+
+
+Source distribution installation
+''''''''''''''''''''''''''''''''
+
+From the source distribution, go to the extracted directory (located in the repo) and simply run
+
+    python setup.py install
+
 ================
  Running Pylint
 ================
@@ -85,7 +103,9 @@ specify the default values.  You can specify a configuration file on the
 command line using the ``--rcfile`` option.  Otherwise, Pylint searches for a
 configuration file in the following order and uses the first one it finds:
 
-1. ``pylintrc`` in the current working directory
+Note: pylintrc and .pylintrc are located in the repo for use.
+
+1. ``pylintrc`` in the current working directory 
 2. ``.pylintrc`` in the current working directory
 3. If the current working directory is in a Python module, Pylint searches \
    up the hierarchy of Python modules until it finds a ``pylintrc`` file. \
