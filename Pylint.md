@@ -94,7 +94,7 @@ configuration file in the following order and uses the first one it finds:
    contains an ``__init__.py`` file.
 4. The file named by environment variable ``PYLINTRC``
 if you have a home directory which isn't ``/root``:
-    ``.pylintrc`` in your home directory
+    ``.pylintrc`` in your home directory or
     ``.config/pylintrc`` in your home directory
 5. ``/etc/pylintrc``
 
