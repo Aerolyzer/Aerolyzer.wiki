@@ -3,4 +3,9 @@
 
 ### [Weekly Updates](https://github.com/Aerolyzer/Aerolyzer/wiki/Updates) ###
 
-###[Pylint Support](https://github.com/Aerolyzer/Aerolyzer/wiki/Pylint)
+
+
+#### Pylint support ###
+This repo uses Pylint version 1.6.4
+Usage:
+    pylint --rcfile=aerolyzer_lint_file
