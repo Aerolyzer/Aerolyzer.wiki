@@ -6,8 +6,6 @@
 
 
 #### Pylint support ###
-This repo uses Pylint version 1.6.4
-
-Usage:
+This repo uses Pylint version 1.6.4. Usage:
 
     pylint --rcfile=aerolyzer_lint_file
