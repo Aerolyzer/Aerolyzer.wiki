@@ -5,3 +5,7 @@
 [Week 3](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-3-Jesse)
 
 [Week 4](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-4-Jesse)
+
+[Week 5](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-5-Jesse)
+
+[Week 6](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-6-Jesse)
