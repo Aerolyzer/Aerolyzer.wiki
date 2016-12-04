@@ -1,0 +1,6 @@
+* [Home](https://github.com/Aerolyzer/Aerolyzer/wiki)
+* [Weekly Updates Home](https://github.com/Aerolyzer/Aerolyzer/wiki/Updates)
+* [Fall 2016 Weekly Updates](https://github.com/Aerolyzer/Aerolyzer/wiki/Fall-2016-Updates)
+  * [Reilly F16](https://github.com/Aerolyzer/Aerolyzer/wiki/Reilly-Fall-2016)
+  * [Sophia F16](https://github.com/Aerolyzer/Aerolyzer/wiki/Sophia-Fall-2016)
+  * [Jesse F16](https://github.com/Aerolyzer/Aerolyzer/wiki/Jesse-Fall-2016)
