@@ -1,1 +1,1 @@
-[Week 1](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-1-SophiaW17)
+[Week 1](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-1-Sophia-W17)
