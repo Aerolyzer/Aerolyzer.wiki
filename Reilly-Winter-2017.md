@@ -1,1 +1,1 @@
-[Week 1](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-1-ReillyW17)
+[Week 1](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-1-Reilly-W17)
