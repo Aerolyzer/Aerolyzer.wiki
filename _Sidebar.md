@@ -4,3 +4,7 @@
   * [Reilly F16](https://github.com/Aerolyzer/Aerolyzer/wiki/Reilly-Fall-2016)
   * [Sophia F16](https://github.com/Aerolyzer/Aerolyzer/wiki/Sophia-Fall-2016)
   * [Jesse F16](https://github.com/Aerolyzer/Aerolyzer/wiki/Jesse-Fall-2016)
+* [Winter 2017 Weekly Updates](https://github.com/Aerolyzer/Aerolyzer/wiki/Winter-2017-Updates)
+  * [Reilly W17](https://github.com/Aerolyzer/Aerolyzer/wiki/Reilly-Winter-2017)
+  * [Sophia W17](https://github.com/Aerolyzer/Aerolyzer/wiki/Sophia-Winter-2017)
+  * [Jesse W17](https://github.com/Aerolyzer/Aerolyzer/wiki/Jesse-Winter-2017)
