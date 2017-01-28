@@ -2,9 +2,9 @@
 # Weekly Update 3 #
 ## Reilly ##
 ### Plans for the coming week ###
-This week, we are going to narrow down a specific Bootstrap theme and create our site's home and about pages. We will then have CSS and a general style to work with for implementing the rest of the site. 
+This week, we are going to narrow down a specific Bootstrap theme and create our site's Home and About pages. This will give us CSS and a general skeleton to work with for implementing the rest of the site. 
 
-We will also be gathering EXIF data from various mobile images and aggregate info about mobile-specific tags. We will use the results to refine our restrictions, specifically the requirements that the image be taken on a mobile phone, free of editing/filtering, of type .jpg, and greater than a minimum resolution. We will be using Apache Zeppelin to accomplish this.
+We will also be gathering EXIF data from various mobile images and aggregating info about mobile-specific tags. We will use the results to refine our restrictions, specifically the requirements that the image be taken on a mobile phone, free of editing/filtering, of type .jpg, and greater than a minimum resolution. We will be using Apache Zeppelin to accomplish this.
 
 Finally, we will be looking into Exif.js as a way to import EXIF data from user's images in Python/javascript.
 
