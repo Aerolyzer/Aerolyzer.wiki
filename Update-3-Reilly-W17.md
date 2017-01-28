@@ -9,7 +9,7 @@ We will also be gathering EXIF data from various mobile images and aggregating i
 Finally, we will be looking into Exif.js as a way to import EXIF data from user's images in Python/javascript.
 
 ### Progress since last week ###
-This past week, we worked on updating the wireframe prototype creating a working wireframe to guide our implementation. We also talked about the database design and came up with the tables for our schema. Our team is on the same page for our data flow, our UX, and how we will get data from users to our server.
+This past week, we worked on updating the wireframe prototype and created a working wireframe to guide our implementation. We also talked about the database design and came up with the tables for our schema. Our team is on the same page for our data flow, our UX, and how we will get data from users to our server.
 
 ### Problems encountered ###
-Since we worked on our database design and made some changes, these will eventually need to be added to our Design doc. Additionally, we will probably end up using Exi.js for our implementation rather than the ExifRead Python library; this change will need to be reflected in our Tech Review and Design doc as well. Finally, we will need to update our requirements to include a constraint for uploading only .jpg images.
+Since we worked on our database design and made some changes, these will eventually need to be added to our Design doc. Additionally, we will probably end up using Exif.js for our implementation (rather than the ExifRead Python library); this change will need to be reflected in our Tech Review and Design doc as well. Finally, we will need to update our requirements to include a constraint for uploading only .jpg images.
