@@ -1,5 +1,5 @@
 
-# Weekly Update 1 #
+# Weekly Update 2 #
 ## Reilly ##
 ### Plans for the coming week ###
 This week, we will be updating the wireframe prototype and figuring out which Bootstrap theme we will be using. Our client suggested some changes for the website design; we will implement these in our wireframe and complete this task by our meeting next Friday.
