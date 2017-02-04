@@ -1,5 +1,5 @@
 
-# Weekly Update 3 #
+# Weekly Update 4 #
 ## Reilly ##
 ### Plans for the coming week ###
 This week, we will be working on implementing a Django framework for the frontend of our website and figuring out how to integrate our current HTML/Bootstrap CSS within that framework. I will also push our current HTML/CSS for our home page mockup to the Aerolyzer_Website repo. 
