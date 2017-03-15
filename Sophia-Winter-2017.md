@@ -2,3 +2,6 @@
 
 [Week 2](https://github.com/Aerolyzer/Aerolyzer/wiki/Week-2)
 
+[Week 3](https://github.com/Aerolyzer/Aerolyzer/wiki/Sophia-Week-3)
+
+
