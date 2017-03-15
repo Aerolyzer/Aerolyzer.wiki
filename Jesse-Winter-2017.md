@@ -17,5 +17,3 @@
 [Week 9](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-9-Jesse-W17)
 
 [Week 10](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-10-Jesse-W17)
-
-[Week 11](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-11-Jesse-W17)
