@@ -16,4 +16,4 @@
 
 [Week 9](https://github.com/Aerolyzer/Aerolyzer/wiki/Sophia-Week-9-W17)
 
-[Week 10] (https://github.com/Aerolyzer/Aerolyzer/wiki/Sophia-Week-10-W17)
+[Week 10](https://github.com/Aerolyzer/Aerolyzer/wiki/Sophia-Week-10-W17)
