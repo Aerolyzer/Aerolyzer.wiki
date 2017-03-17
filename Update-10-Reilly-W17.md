@@ -12,3 +12,5 @@ Finally, the team worked on and completed our poster draft.
 
 ### Problems encountered ###
 I will need to discuss the image table schema with our client to make sure the code currently in our repo reflects how we want to store images and other image-related data.
+
+Also, after the bit of research I did on MISR, I think the team will need to talk with our client about how we plan on using MISR datasets to pull geo-related data for uploaded images.
