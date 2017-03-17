@@ -8,3 +8,7 @@
   * [Reilly W17](https://github.com/Aerolyzer/Aerolyzer/wiki/Reilly-Winter-2017)
   * [Sophia W17](https://github.com/Aerolyzer/Aerolyzer/wiki/Sophia-Winter-2017)
   * [Jesse W17](https://github.com/Aerolyzer/Aerolyzer/wiki/Jesse-Winter-2017)
+* [Spring 2017 Weekly Updates](https://github.com/Aerolyzer/Aerolyzer/wiki/Spring-2017-Updates)
+  * [Reilly S17](https://github.com/Aerolyzer/Aerolyzer/wiki/Reilly-Spring-2017)
+  * [Sophia S17](https://github.com/Aerolyzer/Aerolyzer/wiki/Sophia-Spring-2017)
+  * [Jesse S17](https://github.com/Aerolyzer/Aerolyzer/wiki/Jesse-Spring-2017)
