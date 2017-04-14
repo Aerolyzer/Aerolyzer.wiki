@@ -1,4 +1,4 @@
-# Weekly Update 1 #
+# Weekly Update 2 #
 ## Reilly ##
 ### Plans for the coming week ###
 For the upcoming week, I plan to continue working on integrating the pieces of our project together. This will probably involve working with Jesse and Sophia to implement and connect the python code for EXIF data and wunderground. After meeting with our client on Wednesday, I will also  work on any tasks she assigns.
