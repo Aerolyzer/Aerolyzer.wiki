@@ -1,7 +1,7 @@
 # Weekly Update 4 #
 ## Reilly ##
 ### Plans for the coming week ###
-This week, we plan on committing our updated requirements doc and completing our wired assignments. For our project, we will be getting the app ready for expo by completing more features. Also, once we get feedback from our client/Kevin, we will update our requirements document this week. Finally, we will submit our poster for printing on Sunday.
+This week, we plan on committing our updated requirements doc and completing our wired assignments. For our project, we will be getting the app ready for expo by completing more features. Finally, we will submit our poster for printing on Sunday.
 
 ### Progress since last week ###
 This past week, I integrated our weather retrieval script and made some changes to the upload photo functionality. I also worked with Sophia to store images in our database once all checks have passed and aerosol data was able to be captured. Overall, I worked on getting our app ready for the code freeze.
