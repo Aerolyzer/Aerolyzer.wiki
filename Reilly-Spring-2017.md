@@ -11,9 +11,3 @@
 [Week 6](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-6-Reilly-S17)
 
 [Week 7](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-7-Reilly-S17)
-
-[Week 8](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-8-Reilly-S17)
-
-[Week 9](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-9-Reilly-S17)
-
-[Week 10](https://github.com/Aerolyzer/Aerolyzer/wiki/Update-10-Reilly-S17)
