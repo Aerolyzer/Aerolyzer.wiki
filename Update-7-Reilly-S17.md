@@ -4,7 +4,7 @@
 This week, our team will meet with our client to reflect and give feedback about our project. We will also complete our three short writing assignments and potentially start working on updating/revising documents. 
 
 ### Progress since last week ###
-This past week, we practiced our pitch with our client and fixed a couple bugs in production (one for if an image was too large and another for our Sole database core). Other than that, we really just prepped for expo.
+This past week, we practiced our pitch with our client and fixed a couple bugs in production (one for if an image was too large and another for our Solr database core). Other than that, we really just prepped for expo.
 
 ### Problems encountered ###
 I noticed a few UI bugs during expo that I will make issues for on our repo. 
@@ -36,4 +36,4 @@ I think I would be satisfied - we have a working app, issues on the repo for stu
 
 - If your project were to be continued next year, what do you think needs to be working on?
 
-This project will be continued next year! The issues in our repo will be what needs to be worked on. These include the atmospheric science code (MISR satellite data retrieval and core algorithm), displaying aerosol results, improving some of the data quality and retrieval scripts, and UI fixes.
+This project will be continued next year! The issues in our repo will be what needs to be worked on, including improving some of the data quality and retrieval scripts, as well as UI fixes. Additionally, the atmospheric science code (MISR satellite data retrieval and core algorithm) and displaying aerosol results will need to be worked on.
